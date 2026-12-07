@@ -7,7 +7,8 @@
 //!   Streamline files exist on RTX 30/20-series GPUs via `fg_choice`).
 //! - Built-in `mods\` loader: loads every `.dll` / `.asi` in `<larp-root>\mods`, `<exe-dir>\mods`,
 //!   and `%LOCALAPPDATA%\larp\mods` (deduplicated by filename). Set `LARP_NO_MODS=1` to disable.
-//!   The `.asi` files beside `ViceHook.dll` are left to ViceHook, which loads them itself.
+//!   The `.asi` files beside `ViceHook.dll` are left to ViceHook, which loads them itself,
+//!   once it has loaded; if it fails to load, larp loads them as without it.
 //! - A `winmm.dll` proxy beside `larp.exe`: `winmm.dll` is delay-loaded (`build.rs`), so it is
 //!   loaded here, first, by its full path, instead of while Windows starts the process (the
 //!   log and the run summary say which `winmm.dll` was loaded and from where).
