@@ -139,5 +139,6 @@ Enhanced `larp.exe` loads `.dll` and `.asi` mods natively at startup — no `xin
 
 1. Create a **`mods`** folder inside your `Larp\` folder (`Larp\mods\`).
 2. Drop your trainer `.dll` or `.asi` (e.g., `worldsmith.dll`) into `Larp\mods\`.
+   - **ViceHook plugins:** with `ViceHook.dll` in a mods folder, larp loads ViceHook and leaves the `.asi` files beside it (its plugins, such as ViceMenu or Kerosene) to ViceHook, which loads them itself and reloads them with Insert. larp no longer loads them a second time.
 3. **Z-ROX Controller Hold (`LARP_TRAINER=1`):** When `LARP_TRAINER=1` is set, `larp.exe` maps the shared Z-ROX memory page (`0x5A52_4F58_0000`) so navigating the Z-ROX menu on a gamepad pauses D-Pad / A / B / LB / RB inputs in-game automatically.
 4. Set `$env:LARP_NO_MODS = '1'` if you want to temporarily boot with all mods disabled.
